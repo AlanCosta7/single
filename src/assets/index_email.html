@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Confirmation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            width: 100%;
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .header {
+            text-align: center;
+        }
+        .header img {
+            max-width: 150px;
+        }
+        .content {
+            margin: 20px 0;
+        }
+        .order-details {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+        .order-details th, .order-details td {
+            border: 1px solid #dddddd;
+            padding: 8px;
+            text-align: left;
+        }
+        .order-details th {
+            background-color: #f2f2f2;
+        }
+        .footer {
+            text-align: center;
+            font-size: 12px;
+            color: #777777;
+        }
+        .footer a {
+            color: #007BFF;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="https://firebasestorage.googleapis.com/v0/b/quality-upholstery.appspot.com/o/single%2Flogo.single_400x400.webp?alt=media&token=c16baeeb-26f6-4f5b-aeb9-cdef0e24f3eb" alt="Company Logo">
+        </div>
+        <div class="content">
+            <h2>Order Confirmation - Thank You for Your Purchase!</h2>
+            <p>Dear [Customer's Name],</p>
+            <p>Thank you for shopping with Single! We are delighted to confirm your purchase. Below are the details of your order:</p>
+            <h3>Order ID: [order_id]</h3>
+            <table class="order-details">
+                <thead>
+                    <tr>
+                        <th>Title</th>
+                        <th>Description</th>
+                        <th>Amount</th>
+                        <th>Price</th>
+                        <th>Image</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Repeat this <tr> block for each item in the purchase array -->
+                    <tr>
+                        <td>[title]</td>
+                        <td>[description]</td>
+                        <td>[amount]</td>
+                        <td>[valor]</td>
+                        <td><img src="[img]" alt="[title]" style="max-width: 50px;"></td>
+                    </tr>
+                    <!-- End repeat -->
+                </tbody>
+            </table>
+            <p>Your order is being processed and you will receive a notification once it has been shipped.</p>
+            <h3>Shipping Information:</h3>
+            <p>[Customer's Shipping Address]</p>
+            <p>If you have any questions or need further assistance, please feel free to contact our customer support team at <a href="mailto:support@singleboards.co">support@singleboards.co</a> or call us at <a href="tel:+19414486093">+1 941 448-6093</a>.</p>
+            <p>Thank you for choosing Single. We hope you enjoy your purchase!</p>
+        </div>
+        <div class="footer">
+            <p>1950 Whitfield Park Drive, A-2, Sarasota, FL 34243, United States</p>
+            <p><a href="https://singleboards.co">singleboards.co</a></p>
+            <p><a href="[unsubscribe_link]">Unsubscribe</a></p>
+        </div>
+    </div>
+</body>
+</html>
